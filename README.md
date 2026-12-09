@@ -58,8 +58,5 @@ Durante o início ou o andamento de um banho, `S` e `P` continuam disponíveis. 
 ## Pendências da entrega
 
 - [ ] Inserir o link do vídeo final do pitch de até 3 min.
-- [ ] Incluir fotos do protótipo físico e atualizar a documentação do circuito com o módulo Bluetooth usado na bancada.
-- [ ] Validar a montagem física, conferir a leitura dos sensores e testar o envio de comandos e o recebimento do placar no celular. Demonstrar esse funcionamento ao vivo.
-- [ ] Incluir o link do vídeo da demonstração para concorrer ao prêmio do período.
 
 O potenciômetro representa a vazão no circuito da figura. Medir a vazão em um banho real exigiria um sensor de vazão e calibração própria. Os testes feitos em simulação e em ambiente local estão descritos no relatório.
