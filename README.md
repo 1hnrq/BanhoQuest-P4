@@ -57,7 +57,6 @@ Durante o início ou o andamento de um banho, `S` e `P` continuam disponíveis. 
 
 ## Pendências da entrega
 
-- [ ] Exportar os slides finais em PDF e incluí-los em `docs/`.
 - [ ] Inserir o link do vídeo final do pitch de até 3 min.
 - [ ] Incluir fotos do protótipo físico e atualizar a documentação do circuito com o módulo Bluetooth usado na bancada.
 - [ ] Validar a montagem física, conferir a leitura dos sensores e testar o envio de comandos e o recebimento do placar no celular. Demonstrar esse funcionamento ao vivo.
