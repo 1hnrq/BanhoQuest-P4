@@ -55,8 +55,8 @@ Durante o início ou o andamento de um banho, `S` e `P` continuam disponíveis. 
 - [Proposta de produto (MVP)](docs/Proposta_de_Produto_MVP_BanhoQuest.pdf)
 - [Montagem simulada no Tinkercad](docs/imagens/circuito_tinkercad.png)
 
-## Pendências da entrega
+## Pitch final
 
-- [ ] Inserir o link do vídeo final do pitch de até 3 min.
+[Assistir ao pitch final do BanhoQuest no YouTube](https://youtu.be/OnvmlLInZsk)
 
 O potenciômetro representa a vazão no circuito da figura. Medir a vazão em um banho real exigiria um sensor de vazão e calibração própria. Os testes feitos em simulação e em ambiente local estão descritos no relatório.
