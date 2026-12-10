@@ -21,6 +21,8 @@ O botão seleciona um dos três perfis. O sensor PIR detecta movimento, o TMP36 
 
 ## Circuito e código
 
+[Abrir o circuito do BanhoQuest no Tinkercad](https://www.tinkercad.com/things/1FACELHCnMY-banhoquest-projeto-4)
+
 ![Montagem simulada do BanhoQuest no Tinkercad](docs/imagens/circuito_tinkercad.png)
 
 | Pinos | Componente | Uso |
